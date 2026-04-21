@@ -70,7 +70,7 @@ _collection = _chroma_client.get_or_create_collection("financebench")
 print(f"Loaded {_collection.count()} chunks from ChromaDB")
 
 _llm = genai.GenerativeModel(
-    model_name="gemini-2.0-flash",
+    model_name="gemini-2.5-flash",
     system_instruction=SYSTEM_PROMPT,
     generation_config=genai.types.GenerationConfig(
         temperature=0.0,
