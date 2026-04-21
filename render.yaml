@@ -1,0 +1,10 @@
+services:
+  - type: web
+    name: financial-rag
+    runtime: docker
+    dockerfilePath: ./Dockerfile
+    envVars:
+      - key: GEMINI_API_KEY
+        sync: false   # You'll paste this in the Render dashboard
+    plan: free
+    healthCheckPath: /health
